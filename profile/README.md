@@ -2,8 +2,8 @@
 
 ## Team members
 
-- Maurice de Klein
-- Nicole de Klein
+- Maurice de Kleijn
+- Nicole de Kleijn
 - Jesse Gonzalez
 - Angel Daza
 - Flavio Haffner
